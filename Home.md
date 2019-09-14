@@ -12,6 +12,14 @@ Steps:
 * Download an Eclipse installer from https://www.eclipse.org/downloads/
 * Install **Eclipse IDE for Java Developers**
 * Launch Eclipse
-* When the welcome screen opens, select **Import Existing Projects**. You can also find this option from the File menu if you don't get a welcome screen
-* Under **Select Root Directory**, pick the `org.hl7.fhir.core` directory (the root of the project)
+* When the welcome screen opens, select **Import Existing Projects**. 
+   * If you don't get a welcome screen when you launch eclipse, you can also do the following:
+      * File -> Import...
+      * General -> Existing Projects into Workspace 
+* Select the following options:
+   * Under **Select Root Directory**, pick the `org.hl7.fhir.core` directory (the root of the project)
+   * Check off "Search for nested projects"
+   * Do not check off "Copy projects into workspace"
+* Click finish
+
 
