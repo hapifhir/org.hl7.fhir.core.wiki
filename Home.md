@@ -12,14 +12,11 @@ Steps:
 * Download an Eclipse installer from https://www.eclipse.org/downloads/
 * Install **Eclipse IDE for Java Developers**
 * Launch Eclipse
-* When the welcome screen opens, select **Import Existing Projects**. 
-   * If you don't get a welcome screen when you launch eclipse, you can also do the following:
-      * File -> Import...
-      * General -> Existing Projects into Workspace 
-* Select the following options:
+* If the welcome screen opens, close it
+* Import the project:
+   * File -> Import...
+   * Maven -> Existing Maven Projects
+   * Click **Next**
    * Under **Select Root Directory**, pick the `org.hl7.fhir.core` directory (the root of the project)
-   * Check off "Search for nested projects"
-   * Do not check off "Copy projects into workspace"
-* Click finish
-
-
+   * Click **Finish**
+* Eclipse will now try to build the project, and this takes a while. Wait until you don't see "Building Workspace"  in the bottom right corner of the window
