@@ -19,4 +19,5 @@ Steps:
    * Click **Next**
    * Under **Select Root Directory**, pick the `org.hl7.fhir.core` directory (the root of the project)
    * Click **Finish**
+* If you are prompted to install the **m2e-connector** plugin, you should do so
 * Eclipse will now try to build the project, and this takes a while. Wait until you don't see "Building Workspace"  in the bottom right corner of the window
